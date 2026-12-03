@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Upcoming Release]
 
+## [1.27.0]
+
+- Updated libdeflate to v1.27.
+
 ## [1.26.1]
 
 - `libdeflate-sys`'s `dynamic` build now specifies a libdeflate of

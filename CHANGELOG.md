@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Upcoming Release]
 
+- MSVC now builds the bundled libdeflate with `/std:c11`, so that
+  atomics work correctly (#60, #61).
+
 ## [1.27.0]
 
 - Updated libdeflate to v1.27

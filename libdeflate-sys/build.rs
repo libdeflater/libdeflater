@@ -39,7 +39,9 @@ fn main() {
         .warnings(false)
         .out_dir(dst.join("lib"));
 
-    if cfg!(feature = "freestanding") && !build.get_compiler().is_like_msvc() {
+    if build.get_compiler().is_like_msvc() {
+        build.flag("/std:c11");
+    } else if cfg!(feature = "freestanding") {
         build
             .flag("-ffreestanding")
             .flag("-nostdlib")
